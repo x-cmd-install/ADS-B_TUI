@@ -45,12 +45,12 @@ Total: **11,229** lines of code across **24** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-11 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-11 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-13 | 1 | 3 | 0 | 0 | 1 | 4 |
-| 360d | 2025-12-15 | 3 | 18 | 0 | 3 | 1 | 81 |
-| last720d | 2024-12-20 | 3 | 18 | 0 | 3 | 1 | 101 |
+| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-12 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-12 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-14 | 1 | 3 | 0 | 0 | 1 | 4 |
+| 360d | 2025-12-16 | 3 | 18 | 0 | 3 | 1 | 81 |
+| last720d | 2024-12-21 | 3 | 18 | 0 | 3 | 1 | 101 |
 
 ## Release assets
 
@@ -69,4 +69,4 @@ Install metadata for ADS-B_TUI lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:51:37Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:13:44Z._
