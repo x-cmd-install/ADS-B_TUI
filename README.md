@@ -35,22 +35,22 @@ Total: **11,229** lines of code across **24** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 120 · **Forks**: 5 · **Open issues**: 4 · **Contributors**: 2
+- **Stars**: 120 · **Forks**: 6 · **Open issues**: 4 · **Contributors**: 2
 
 ## Totals (cumulative)
 
-- **Releases**: 3 · **Merged PRs**: 18 · **Open PRs**: 0 · **Closed issues**: 3 · **Open issues**: 1 · **Commits**: 101
+- **Releases**: 3 · **Merged PRs**: 18 · **Open PRs**: 1 · **Closed issues**: 3 · **Open issues**: 1 · **Commits**: 101
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-19 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-19 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-21 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 360d | 2025-12-23 | 3 | 18 | 0 | 3 | 1 | 81 |
-| last720d | 2024-12-28 | 3 | 18 | 0 | 3 | 1 | 101 |
+| 30d | 2026-11-19 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-20 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 90d | 2026-09-20 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last180d | 2026-06-22 | 0 | 0 | 1 | 0 | 1 | 0 |
+| 360d | 2025-12-24 | 3 | 18 | 1 | 3 | 1 | 81 |
+| last720d | 2024-12-29 | 3 | 18 | 1 | 3 | 1 | 101 |
 
 ## Release assets
 
@@ -69,4 +69,4 @@ Install metadata for ADS-B_TUI lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:25:49Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:15:21Z._
