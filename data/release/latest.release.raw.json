@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 4486396,
       "digest": "sha256:38cdfb0894cd551673db9ae8f292d50229c24b1a22aef66e850e17e58590346d",
-      "download_count": 3,
+      "download_count": 7,
       "created_at": "2026-12-22T07:31:42Z",
       "updated_at": "2026-12-22T07:31:43Z",
       "browser_download_url": "https://github.com/j4v3l/ADS-B_TUI/releases/download/v0.3.0/adsb-tui-linux-x64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 3678931,
       "digest": "sha256:10b5bd9dc43bd401038fb9a16464401d0e30ac5d107545fda8fe30198dd02964",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-22T07:31:42Z",
       "updated_at": "2026-12-22T07:31:42Z",
       "browser_download_url": "https://github.com/j4v3l/ADS-B_TUI/releases/download/v0.3.0/adsb-tui-windows-x64.zip"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 369,
       "digest": "sha256:d31deb55ed639f8340d5d5184ab2c0ef11b6959213bbdd7a3831a599e7725c40",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-22T07:31:41Z",
       "updated_at": "2026-12-22T07:31:42Z",
       "browser_download_url": "https://github.com/j4v3l/ADS-B_TUI/releases/download/v0.3.0/SHA256SUMS"
